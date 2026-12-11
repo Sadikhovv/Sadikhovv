@@ -1,16 +1,28 @@
-## Hi there 👋
 
-<!--
-**Sadikhovv/Sadikhovv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Anar Sadikhov 👋
 
-Here are some ideas to get you started:
+### Aspiring Data Analyst
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in Data Analytics, SQL, and transforming raw data into meaningful insights.
+
+Currently developing my skills in:
+
+- **SQL:** Microsoft SQL Server (T-SQL)
+- **Excel:** Data Analysis, Pivot Tables, Data Visualization
+- **Python:** Pandas, NumPy, Data Analysis
+- **Power BI:** Data Modeling, DAX, Data Visualization
+
+### 🎯 Current Focus
+- Improving SQL and database management skills
+- Building practical data analytics projects
+- Developing analytical and problem-solving skills
+
+### 🛠️ Technologies & Tools
+- Microsoft SQL Server
+- Microsoft Excel
+- Python
+- Power BI
+- Git & GitHub
+
+### 📫 Connect with me
+- GitHub: [Sadikhovv](https://github.com/Sadikhovv)
